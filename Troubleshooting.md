@@ -23,7 +23,9 @@ If the second line is missing, please file an issue. I don't think we had anyone
 There are two main causes for this problem:
 
 * Another mod provides its own XComGame replacement. These mods **will** conflict and only one of them can be enabled at a given time.
-* The game failed to load the XComGame replacement. You can try circumventing that problem by copying all files from  
+* The game failed to load the XComGame replacement. Both Steam Family Sharing and a missing internet connection have been reported to cause this.
+
+You can try circumventing that problem by copying all files from  
 
 <!-- -->
 
