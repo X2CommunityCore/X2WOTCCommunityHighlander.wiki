@@ -35,4 +35,6 @@ to
 
 (Steam path may vary)
 
+Please note that after doing this, removing the X2WOTCCommunityHighlander requires you to remove the files you copied manually.
+
 If this still doesn't work, and you have confirmed that it's not another mod interfering, please file an issue.
