@@ -11,7 +11,7 @@ Open the following file in a text editor
 
 and look for two lines (time and version may vary):
 
-    [0015.83] X2WOTCCommunityHighlander: Created CHXCOMGameVersionTemplate with version 1.14.0
+    [0015.83] ScriptLog: X2WOTCCommunityHighlander: Created CHXCOMGameVersionTemplate with version 1.14.0
     [0017.79] X2WOTCCommunityHighlander: Companion script package loaded
 
 If the first line is missing, the XComGame replacement package is not working. For potential fixes, see below.
