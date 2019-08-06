@@ -42,3 +42,7 @@ or your respective installation location to
 Please note that after doing this, removing the X2WOTCCommunityHighlander requires you to remove the files you copied manually.
 
 If this still doesn't work, and you have confirmed that it's not another mod interfering, please file an issue.
+
+# Local installation not working
+
+If you install the Highlander as a local mod, it needs to be placed in `steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\`. The game will not load XComGame replacement from other folders
