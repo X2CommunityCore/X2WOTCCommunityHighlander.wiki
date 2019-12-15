@@ -2,6 +2,12 @@
 
 First, try running the game without any mods, and then only with the Highlander. If the game crashes in either of these, follow the basic troubleshooting steps outlined at [2K Support](https://support.2k.com/hc/en-us/articles/217132417-XCOM-2-Basic-Tech-Troubleshooting). In particular, try [refreshing your INI files](https://steamcommunity.com/workshop/filedetails/discussion/1126623381/1474222595301114193/).
 
+Additionally, verify that you are using the most recent version of the game. The currently available Windows version on Steam will print the following two lines to the log (`%USERPROFILE%/Documents/My Games/XCOM 2 War of the Chosen/XComGame/Logs/Launch.log`):
+
+    Init: Compiled (64-bit): Sep 13 2018 03:53:23
+    -- snip --
+    Init: FxsChangelist: 374751
+
 # Other Highlander versions installed
 
 There are a number of places where copies of the Highlander might be installed:
