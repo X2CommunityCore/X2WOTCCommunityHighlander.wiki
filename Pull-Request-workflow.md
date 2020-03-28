@@ -25,6 +25,8 @@ Pull requests generally require a review to be merged. If your PR is ready for r
 * Changes are required: Signified with the `waiting-on-author` label, you are expected to address review comments and update your PR. If you made the changes, apply the `ready-to-review` label again and use the requires re-review function to inform your reviewers you updated the pull request with their requested changes.
 * Approved: Your change is eligible to be merged into `master` and may be included in the next beta release. Mark your pull request with the `ready-for-merge` label.
 
+This flowchart should demonstrate the workflow:
 
+![pullrequest-workflow](https://user-images.githubusercontent.com/30629257/77830210-43993a00-7127-11ea-91bd-a91c888e9669.png)
 
 Note that a previously approved PR may be found to require changes later, for example if there are merge conflicts.
