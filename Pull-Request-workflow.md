@@ -7,7 +7,7 @@ This document describes the intended workflow for making changes to the Highland
 
 ## Pull Requests
 
-Changes are usually made through merging [Pull Requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) into `master`. Only rarely and under justified circumstances should a branch be directly (force-)pushed to.
+Changes are usually made through merging [Pull Requests](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) into `master`. `master` and `stable` should only rarely and under justified circumstances be directly (force-)pushed to. 
 
 One exception is forwarding the `stable` branch when a new workshop release is made. This may require a force-push.
 
@@ -22,7 +22,7 @@ Pull requests may need a separate tracking issue:
 
 Pull requests generally require a review to be merged. If your PR is ready for review, comment something to that effect or apply the `ready-to-review` label (repository permissions may be required, ask in the Discord channel). Your PR will hopefully be reviewed quickly, with two possible outcomes:
 
-* Changes are required: Signified with the `waiting-on-author` label, you are expected to address review comments and update your PR.
+* Changes are required: Signified with the `waiting-on-author` label, you are expected to address review comments and update your PR. If you made the changes, apply the `ready-to-review` label again.
 * Approved: Your change is eligible to be merged into `master` and may be included in the next beta release.
 
 Note that a previously approved PR may be found to require changes later, for example if there are merge conflicts.
