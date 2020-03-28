@@ -22,7 +22,9 @@ Pull requests may need a separate tracking issue:
 
 Pull requests generally require a review to be merged. If your PR is ready for review, comment something to that effect or apply the `ready-to-review` label (repository permissions may be required, ask in the Discord channel). Your PR will hopefully be reviewed quickly, with two possible outcomes:
 
-* Changes are required: Signified with the `waiting-on-author` label, you are expected to address review comments and update your PR. If you made the changes, apply the `ready-to-review` label again.
-* Approved: Your change is eligible to be merged into `master` and may be included in the next beta release.
+* Changes are required: Signified with the `waiting-on-author` label, you are expected to address review comments and update your PR. If you made the changes, apply the `ready-to-review` label again and use the requires re-review function to inform your reviewers you updated the pull request with their requested changes.
+* Approved: Your change is eligible to be merged into `master` and may be included in the next beta release. Mark your pull request with the `ready-for-merge` label.
+
+
 
 Note that a previously approved PR may be found to require changes later, for example if there are merge conflicts.
