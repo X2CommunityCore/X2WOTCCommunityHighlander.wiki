@@ -52,3 +52,9 @@ If this still doesn't work, and you have confirmed that it's not another mod int
 # Local installation not working
 
 If you install the Highlander as a local mod, it needs to be placed in `steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\`. The game will not load XComGame replacement from other folders
+
+# Alien Hunters and Highlander
+
+If you have the **Alien Hunters DLC**, and you are using Highlander of version 1.22 or higher, then you should also install the [**[WOTC] Alien Hunters Community Highlander**](https://steamcommunity.com/sharedfiles/filedetails/?id=1796402257) plugin.
+
+Do not install this plugin if you do not have the Alien Hunters DLC, otherwise you may experience game breaking issues. You may also see an empty popup window from time to time.
