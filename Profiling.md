@@ -43,7 +43,7 @@ The profile can be captured without the SDK, and analyzed without the SDK even o
 
 * Or that we're updating the UI 111 times in one frame and also `GetClassByName` is too expensive...
 
-![GetClassByName](https://imgur.com/3O1NnAq)
+![GetClassByName](https://i.imgur.com/3O1NnAq.png)
 
 * Or that this causes 24ms of Flash commands...
 
