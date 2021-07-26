@@ -10,16 +10,23 @@ Additionally, verify that you are using the most recent version of the game. The
 
 # Other Highlander versions installed
 
-There are a number of places where copies of the Highlander might be installed:
+There are a number of places where copies of the Highlander might be installed. Other Highlander copies and versions usually have one of the following (or similar) folder names:
 
-* `<Steam>/SteamApps/workshop/content/268500/1134256495` -- to remove it, unsubscribe from the workshop version. If you are not subscribed, delete this manually.
-* `<Steam>/SteamApps/common/XCOM 2/XComGame/Mods/1134256495`
-* `<Steam>/SteamApps/common/XCOM 2/XComGame/Mods/X2WOTCCommunityHighlander`
-* `<Steam>/SteamApps/common/XCOM 2/XCom2-WarOfTheChosen/XComGame/Mods/1134256495`
-* `<Steam>/SteamApps/common/XCOM 2/XCom2-WarOfTheChosen/XComGame/Mods/X2WOTCCommunityHighlander`
-* `%USERPROFILE%/Documents/My Games/XCOM2 War of the Chosen/XComGame/CookedPCConsole`
+* `1134256495` (stable workshop)
+* `1796402257` (beta workshop)
+* `X2WOTCCommunityHighlander` (base Highlander mod name)
+* `2534737016` (Alien Hunters Highlander workshop)
+* `DLC2CommunityHighlander` (Alien Hunters Highlander mod name)
 
-To completely remove the Highlander, make sure none of these directories exist.
+These can exist in the following directories:
+
+* `<Steam>/SteamApps/workshop/content/268500/` (Workshop folder, to remove folders from here, unsubscribe from the corresponding workshop mod. If you are not subscribed, delete for example the `1134256495` folder manually.)
+* `<Steam>/SteamApps/common/XCOM 2/XCom2-WarOfTheChosen/XComGame/Mods/` (local WotC mods)
+* `<Steam>/SteamApps/common/XCOM 2/XComGame/Mods/` (local vanilla mods, unlikely to house WotC mods, but possible)
+
+To completely remove the Highlander, make sure none of these directories contain any of the aforementioned folder names.
+
+Finally, the `%USERPROFILE%/Documents/My Games/XCOM2 War of the Chosen/XComGame/CookedPCConsole` directoy may contain `.upk` files directly. Remove them too.
 
 # Log / Main Menu information
 
