@@ -36,7 +36,7 @@ With the Highlander installed, the main menu should show an `X2WOTCCommunityHigh
 
 ![Example tooltip with common error conditions](https://user-images.githubusercontent.com/14299449/50530175-81aa4700-0afb-11e9-8586-eba1aae1f612.png)
 
-If the text shows something other than a version number behind the `X2WOTCCommunityHighlander` (like `WARNINGS` or `ERRORS`), mouse-over the text and read the tooltip. If there are version mismatches (i.e. one component shows `1.17.0` and the other shows `1.18.0`), other Highlander versions might be installed. To fix this, follow [Other Highlander versions installed](#other-highlander-versions-installed).
+If the text shows something other than a version number behind the `X2WOTCCommunityHighlander` (like `WARNINGS` or `ERRORS`), mouse-over the text and read the tooltip. If there are version mismatches (i.e. one component shows `1.17.0` and the other shows `1.18.0`), other Highlander versions might be installed. To fix this, follow [Other Highlander versions installed](#other-highlander-versions-installed). If the issue persists, try unsubscribing and re-subscribing.
 
 If a component is marked as `REQUIRED - NOT FOUND`, it means that some replacements haven't loaded correctly. There are two common causes:
 
