@@ -1,6 +1,8 @@
 # Crashes at startup
 
-First, try running the game without any mods, and then only with the Highlander. If the game crashes in either of these, follow the basic troubleshooting steps outlined at [2K Support](https://support.2k.com/hc/en-us/articles/217132417-XCOM-2-Basic-Tech-Troubleshooting). In particular, try [refreshing your INI files](https://steamcommunity.com/workshop/filedetails/discussion/1126623381/1474222595301114193/).
+First, try running the game without any mods, and then only with the Highlander. If the game crashes in either of these, follow the basic troubleshooting steps outlined at [2K Support](https://support.2k.com/hc/en-us/articles/217132417-XCOM-2-Basic-Tech-Troubleshooting). In particular, try [regenerating User Config folder](https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting#wiki_regenerate_user_config).
+
+If you still experience crashes after this, try the "copying files" method described in the [Log / Main Menu information](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/wiki/Troubleshooting#log--main-menu-information) section below.
 
 Additionally, verify that you are using the most recent version of the game. The currently available Windows version on Steam will print the following two lines to the log (`%USERPROFILE%/Documents/My Games/XCOM 2 War of the Chosen/XComGame/Logs/Launch.log`):
 
