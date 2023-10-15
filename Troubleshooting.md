@@ -63,39 +63,31 @@ To completely remove the Highlander, make sure none of these directories contain
 
 This folder may contain `.upk` files directly. Remove them too.
 
+## 5. Local installation not working
+
+If you installed the Highlander not from the Steam Workshop, but downloaded it manually and set it up as a local mod, make sure you put it into:
+
+`..\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\`
+
+The game will not load XComGame replacement from other folders.
+
 # Log / Main Menu information
 
 With the Highlander installed, the main menu should show an `X2WOTCCommunityHighlander v1.26.0` (version may vary) text in the lower right corner. If this text does not appear, the Highlander is not loaded. Follow the ["game is not loading mods" troubleshooting steps](https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting#wiki_the_game_is_not_loading_mods.21).
 
 A copy of the Highlander's version information can be found in the log file at `%USERPROFILE%/Documents/My Games/XCOM 2 War of the Chosen/XComGame/Logs/Launch.log`.
 
-If the text shows something other than a version number behind the `X2WOTCCommunityHighlander` (like `WARNINGS` or `ERRORS`), mouse-over the text and read the tooltip. If there are version mismatches (i.e. one component shows `1.17.0` and the other shows `1.18.0`), other Highlander versions might be installed. To fix this, follow [Other Highlander versions installed](#other-highlander-versions-installed). If the issue persists, try unsubscribing and re-subscribing.
+If the text shows something other than a version number behind the `X2WOTCCommunityHighlander` (like `WARNINGS` or `ERRORS`), mouse-over the text and read the tooltip. If there are version mismatches (i.e. one component shows `1.17.0` and the other shows `1.18.0`), other Highlander versions might be installed. To fix this, follow [Make sure only one Highlander is installed](#4-make-sure-only-one-highlander-is-installed) steps above. 
 
 ![Example tooltip with common error conditions](https://user-images.githubusercontent.com/14299449/50530175-81aa4700-0afb-11e9-8586-eba1aae1f612.png)
 
+If the issue persists, try the following: restart your PC, launch Steam, unsubscribe from the Highlander, wait a few minutes, then re-subscribe and again wait a few minutes. Do not start the game launcher or any other Steam games while you wait.
 
+If a component is marked as `REQUIRED - NOT FOUND`, it means that some replacements haven't loaded correctly. Try [copying Highlander's files manually](#1-copy-highlander-files-manually) and [disable Steam Family Sharing](#2-disable-steam-family-sharing), if you have enabled it.
 
-If a component is marked as `REQUIRED - NOT FOUND`, it means that some replacements haven't loaded correctly. There are two common causes:
+Another technically possible cause is that some other mod  provides its own XComGame replacement. These mods will conflict and only one of them can be enabled at a given time. However, Highlander is the only known mod to do this. So just make sure you have [only one Highlander is installed](#4-make-sure-only-one-highlander-is-installed)
 
-
-* Another mod provides its own XComGame replacement. These mods will conflict and only one of them can be enabled at a given time.
-* The game failed to load the XComGame replacement. Both Steam Family Sharing and a missing internet connection have been reported to cause this.
-
-The latter problem has been reported to be circumvented by copying all files from
-
-`<Steam>\SteamApps\workshop\content\268500\1134256495\CookedPCConsole\`
-
-or your respective installation location to
-
-`%USERPROFILE%\Documents\My Games\XCOM2 War of the Chosen\XComGame\CookedPCConsole\`
-
-Please note that after doing this, removing the X2WOTCCommunityHighlander requires you to remove the files you copied manually.
-
-If this still doesn't work, and you have confirmed that it's not another mod interfering, please file an issue.
-
-# Local installation not working
-
-If you install the Highlander as a local mod, it needs to be placed in `steamapps\common\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\`. The game will not load XComGame replacement from other folders
+If this still doesn't work, and you have confirmed that it's not another mod interfering, please [**file an issue**](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/issues/new).
 
 # Alien Hunters and Highlander
 
