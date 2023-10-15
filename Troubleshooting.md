@@ -28,7 +28,7 @@ Verify that you are using the most recent version of the game. The currently ava
     -- snip --
     Init: FxsChangelist: 469133
 
-# 4. Make sure only one Highlander is installed
+## 4. Make sure only one Highlander is installed
 
 Only one Highlander can be installed at a time, not counting the Alien Hunters Highlander plugin. 
 
