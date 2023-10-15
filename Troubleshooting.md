@@ -1,44 +1,79 @@
 # Crashes at startup
 
-First, try running the game without any mods, and then only with the Highlander. If the game crashes in either of these, follow the basic troubleshooting steps outlined at [2K Support](https://support.2k.com/hc/en-us/articles/217132417-XCOM-2-Basic-Tech-Troubleshooting). In particular, try [regenerating User Config folder](https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting#wiki_regenerate_user_config).
+First, try running the game without any mods. If the game does not work even without any mods, follow the basic troubleshooting steps outlined at [2K Support](https://support.2k.com/hc/en-us/articles/217132417-XCOM-2-Basic-Tech-Troubleshooting) and [on the modding wiki](https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting#wiki_my_game_crashes_on_launch_even_without_any_mods.21).
 
-If you still experience crashes after this, try the "copying files" method described in the [Log / Main Menu information](https://github.com/X2CommunityCore/X2WOTCCommunityHighlander/wiki/Troubleshooting#log--main-menu-information) section below.
+If the game works without mods, try running it with just the Highlander active. If the game crashes with only Highlander active, try the following solutions:
 
-Additionally, verify that you are using the most recent version of the game. The currently available Windows version on Steam will print the following two lines to the log (`%USERPROFILE%/Documents/My Games/XCOM 2 War of the Chosen/XComGame/Logs/Launch.log`):
+## 1. Copy Highlander files manually
 
-    Init: Compiled (64-bit): Sep 13 2018 03:53:23
+Copying all files from
+
+`<Steam>\SteamApps\workshop\content\268500\1134256495\CookedPCConsole\`
+
+or your respective Highlander installation location to
+
+`%USERPROFILE%\Documents\My Games\XCOM2 War of the Chosen\XComGame\CookedPCConsole\`
+
+Keep in mind that if later you decide to remove the Highlander, you will have to remove the copied files manually as well.
+
+## 2. Disable Steam Family Sharing
+
+It's been known to interfere with the Highlander.
+
+## 3. Check game version
+
+Verify that you are using the most recent version of the game. The currently available Windows version on Steam will print the following two lines to the log (`%USERPROFILE%/Documents/My Games/XCOM 2 War of the Chosen/XComGame/Logs/Launch.log`):
+
+    Init: Compiled (64-bit): Feb 22 2022 14:24:26
     -- snip --
-    Init: FxsChangelist: 374751
+    Init: FxsChangelist: 469133
 
-# Other Highlander versions installed
+# 4. Make sure only one Highlander is installed
 
-There are a number of places where copies of the Highlander might be installed. Other Highlander copies and versions usually have one of the following (or similar) folder names:
+Only one Highlander can be installed at a time, not counting the Alien Hunters Highlander plugin. 
+
+Ensure you have only one of the following mod folders:
 
 * `1134256495` (stable workshop)
 * `1796402257` (beta workshop)
 * `X2WOTCCommunityHighlander` (base Highlander mod name)
+
+And only one of the following mod folders:
+
 * `2534737016` (Alien Hunters Highlander workshop)
 * `DLC2CommunityHighlander` (Alien Hunters Highlander mod name)
 
-These can exist in the following directories:
+Places you should check for these folders (make sure the game is not running before attempting to delete any folders):
 
-* `<Steam>/SteamApps/workshop/content/268500/` (Workshop folder, to remove folders from here, unsubscribe from the corresponding workshop mod. If you are not subscribed, delete for example the `1134256495` folder manually.)
-* `<Steam>/SteamApps/common/XCOM 2/XCom2-WarOfTheChosen/XComGame/Mods/` (local WotC mods)
-* `<Steam>/SteamApps/common/XCOM 2/XComGame/Mods/` (local vanilla mods, unlikely to house WotC mods, but possible)
+* `<Steam>/SteamApps/workshop/content/268500/`
+
+The Steam Workshop folder for XCOM 2. To remove folders from here, right click the mod in Alternative Mod Launcher and select "Delete" or **unsubscribe** from the mod via Steam Workshop. If the folder is still there after doing this, delete it manually. Keep in mind the game and the launcher must be closed.
+
+* `<Steam>/SteamApps/common/XCOM 2/XCom2-WarOfTheChosen/XComGame/Mods/`
+
+Local Mods folder for XCOM 2 War of the Chosen.
+
+* `<Steam>/SteamApps/common/XCOM 2/XComGame/Mods/`
+
+Local Mods folder for vanilla XCOM 2, it's unlikely to hold WOTC mods, but not impossible.
 
 To completely remove the Highlander, make sure none of these directories contain any of the aforementioned folder names.
 
-Finally, the `%USERPROFILE%/Documents/My Games/XCOM2 War of the Chosen/XComGame/CookedPCConsole` directoy may contain `.upk` files directly. Remove them too.
+* `%USERPROFILE%/Documents/My Games/XCOM2 War of the Chosen/XComGame/CookedPCConsole`
+
+This folder may contain `.upk` files directly. Remove them too.
 
 # Log / Main Menu information
 
-A copy of all the information can be found in the log file at `%USERPROFILE%/Documents/My Games/XCOM 2 War of the Chosen/XComGame/Logs/Launch.log`.
+With the Highlander installed, the main menu should show an `X2WOTCCommunityHighlander v1.26.0` (version may vary) text in the lower right corner. If this text does not appear, the Highlander is not loaded. Follow the ["game is not loading mods" troubleshooting steps](https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting#wiki_the_game_is_not_loading_mods.21).
 
-With the Highlander installed, the main menu should show an `X2WOTCCommunityHighlander v1.17.0` (version may vary) text in the lower right corner. If this text does not appear, the Highlander is not enabled in the mod launcher.
+A copy of the Highlander's version information can be found in the log file at `%USERPROFILE%/Documents/My Games/XCOM 2 War of the Chosen/XComGame/Logs/Launch.log`.
+
+If the text shows something other than a version number behind the `X2WOTCCommunityHighlander` (like `WARNINGS` or `ERRORS`), mouse-over the text and read the tooltip. If there are version mismatches (i.e. one component shows `1.17.0` and the other shows `1.18.0`), other Highlander versions might be installed. To fix this, follow [Other Highlander versions installed](#other-highlander-versions-installed). If the issue persists, try unsubscribing and re-subscribing.
 
 ![Example tooltip with common error conditions](https://user-images.githubusercontent.com/14299449/50530175-81aa4700-0afb-11e9-8586-eba1aae1f612.png)
 
-If the text shows something other than a version number behind the `X2WOTCCommunityHighlander` (like `WARNINGS` or `ERRORS`), mouse-over the text and read the tooltip. If there are version mismatches (i.e. one component shows `1.17.0` and the other shows `1.18.0`), other Highlander versions might be installed. To fix this, follow [Other Highlander versions installed](#other-highlander-versions-installed). If the issue persists, try unsubscribing and re-subscribing.
+
 
 If a component is marked as `REQUIRED - NOT FOUND`, it means that some replacements haven't loaded correctly. There are two common causes:
 
