@@ -4,31 +4,37 @@ First, try running the game without any mods. If the game does not work even wit
 
 If the game works without mods, try running it with just the Highlander active. If the game crashes with only Highlander active, try the following solutions:
 
-## 1. Copy Highlander files manually
+## 1. Make sure you're using the right Highlander
 
-Copying all files from
+If you're playing XCOM 2, you need the "vanilla" Highlander: [X2CommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=883383859)
+
+Keep in mind that [Long War 2](https://steamcommunity.com/sharedfiles/filedetails/?id=844674609) has Highlander built-in, and you should not use Highlander and Long War 2 together.
+
+If you're playing XCOM 2 War of the Chosen, you need the WOTC Highlander: [X2WOTCCommunityHighlander](https://steamcommunity.com/sharedfiles/filedetails/?id=1134256495)
+
+## 2. Copy Highlander files manually
+
+Copy all files from
 
 `<Steam>\SteamApps\workshop\content\268500\1134256495\CookedPCConsole\`
 
 or your respective Highlander installation location to
 
-`%USERPROFILE%\Documents\My Games\XCOM2 War of the Chosen\XComGame\CookedPCConsole\`
+`..\Documents\My Games\XCOM2 War of the Chosen\XComGame\CookedPCConsole\`
 
 Keep in mind that if later you decide to remove the Highlander, you will have to remove the copied files manually as well.
 
-## 2. Disable Steam Family Sharing
+## 3. Launch Alternative Mod Launcher as Administrator
+
+If you're using Steam version of the game, you should be using [Alternative Mod Launcher](https://github.com/X2CommunityCore/xcom2-launcher) to play XCOM 2 with mods.
+
+Normally launching AML as Administrator is not necessary, but it can be required in some situations. Typically, not launching AML as Admin just makes the game fail to load any mods, but it has been known to cause crashes with just the Highlander active as well.
+
+## 4. Disable Steam Family Sharing
 
 It's been known to interfere with the Highlander.
 
-## 3. Check game version
-
-Verify that you are using the most recent version of the game. The currently available Windows version on Steam will print the following two lines to the log (`%USERPROFILE%/Documents/My Games/XCOM 2 War of the Chosen/XComGame/Logs/Launch.log`):
-
-    Init: Compiled (64-bit): Feb 22 2022 14:24:26
-    -- snip --
-    Init: FxsChangelist: 469133
-
-## 4. Make sure only one Highlander is installed
+## 5. Make sure only one Highlander is installed
 
 Only one Highlander can be installed at a time, not counting the Alien Hunters Highlander plugin. 
 
@@ -63,13 +69,21 @@ To completely remove the Highlander, make sure none of these directories contain
 
 This folder may contain `.upk` files directly. Remove them too.
 
-## 5. Local installation not working
+## 6. Local installation not working
 
 If you installed the Highlander not from the Steam Workshop, but downloaded it manually and set it up as a local mod, make sure you put it into:
 
 `..\XCOM 2\XCom2-WarOfTheChosen\XComGame\Mods\`
 
 The game will not load XComGame replacement from other folders.
+
+## 7. Check game version
+
+Verify that you are using the most recent version of the game. The currently available Windows version on Steam will print the following two lines to the log (`%USERPROFILE%/Documents/My Games/XCOM 2 War of the Chosen/XComGame/Logs/Launch.log`):
+
+    Init: Compiled (64-bit): Feb 22 2022 14:24:26
+    -- snip --
+    Init: FxsChangelist: 469133
 
 # Log / Main Menu information
 
